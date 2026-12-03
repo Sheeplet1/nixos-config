@@ -129,7 +129,7 @@
               # "aerospace"
               # "betterdisplay"
               "claude-code"
-              "chatgpt"
+              "claude"
               "discord"
               "ghostty"
               # "google-chrome"

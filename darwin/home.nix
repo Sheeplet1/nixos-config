@@ -13,9 +13,10 @@
   xdg.enable = true;
 
   enablePackages.shellDevelopment.enable = true;
+  enablePackages.goDevelopment.enable = true;
   enablePackages.rustDevelopment.enable = true;
   # enablePackages.javaDevelopment.enable = true;
-  enablePackages.zigDevelopment.enable = true;
+  # enablePackages.zigDevelopment.enable = true;
 
   home.packages = with pkgs; [
     mkalias
